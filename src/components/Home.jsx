@@ -39,7 +39,8 @@ const Home = () => {
 
                     <p className="mb-6">
                         I have a broad interest across a lot of things.
-                        What I'm currently into: <span className="text-white">AI agents</span> and <span className="text-white">diamonds</span>.
+                        What I'm currently into: <span className="text-white">AI Agents</span> and <span className="text-white">diamonds</span>.
+                        Actively learning more about evals and building my own agent harness.
                     </p>
 
                     <p className="mb-6">
